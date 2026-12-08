@@ -8,7 +8,7 @@
 [![Ventoy](https://img.shields.io/badge/Ventoy-1.1.19-f97316)](https://www.ventoy.net/)
 [![Platform](https://img.shields.io/badge/platform-Windows-0078d4?logo=windows&logoColor=white)](#requirements)
 [![Dependencies](https://img.shields.io/badge/dependencies-none-22c55e)](#dependencies)
-[![License](https://img.shields.io/badge/license-not%20selected-6b7280.svg)](#license)
+[![License](https://img.shields.io/badge/license-MIT-3da639.svg)](LICENSE)
 
 </div>
 
@@ -336,9 +336,10 @@ vendored here.
 
 ## License
 
-No license has been selected for this repository, so all rights are reserved. Each downloaded image remains
-under its own upstream license; Ventoy is GPLv3 and is not redistributed here. This project downloads from
-official sources and verifies published checksums; it does not redistribute third-party images.
+[MIT](LICENSE) © 2026 Vedant.
+
+Each downloaded image remains under its own upstream license. Ventoy is GPLv3 and is not redistributed here:
+this project downloads from official sources and verifies published checksums.
 
 ---
 
