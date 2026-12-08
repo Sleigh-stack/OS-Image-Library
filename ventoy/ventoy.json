@@ -1,0 +1,71 @@
+{
+  "control": [
+    { "VTOY_DEFAULT_SEARCH_ROOT": "/ISO" },
+    { "VTOY_DEFAULT_MENU_MODE": "1" },
+    { "VTOY_TREE_VIEW_MENU_STYLE": "1" },
+    { "VTOY_MENU_TIMEOUT": "30" },
+    { "VTOY_FILT_DOT_UNDERSCORE_FILE": "1" }
+  ],
+
+  "theme": {
+    "file": "/ventoy/theme/theme.txt",
+    "gfxmode": "1920x1080",
+    "display_mode": "GUI",
+    "ventoy_left": "3%",
+    "ventoy_top": "96%",
+    "ventoy_color": "#8ab4f8"
+  },
+
+  "menu_alias": [
+    { "dir": "/ISO", "alias": "ISO Library" },
+    { "dir": "/ISO/General", "alias": "General Purpose Systems" },
+    { "dir": "/ISO/Security", "alias": "Security and Forensics Labs" },
+    { "dir": "/ISO/Lightweight", "alias": "Lightweight Systems" },
+    { "dir": "/ISO/Recovery", "alias": "Diagnostics and Recovery" },
+    { "dir": "/ISO/Experimental", "alias": "Experimental" },
+
+    { "key": "ubuntu-desktop-amd64.iso", "alias": "Ubuntu Desktop LTS (amd64)" },
+    { "key": "fedora-workstation-live-x86_64.iso", "alias": "Fedora Workstation (x86-64)" },
+    { "key": "linuxmint-cinnamon-64bit.iso", "alias": "Linux Mint Cinnamon (64-bit)" },
+    { "key": "garuda-linux-dr460nized-x86_64.iso", "alias": "Garuda Linux KDE Dr460nized" },
+    { "key": "nixos-graphical-x86_64-linux.iso", "alias": "NixOS Graphical (x86-64)" },
+    { "key": "mx-linux-xfce-x64.iso", "alias": "MX Linux Xfce (x64)" },
+    { "key": "puppy-linux-x86_64.iso", "alias": "Puppy Linux TrixiePup64" },
+    { "key": "bliss-os-x86_64.iso", "alias": "Bliss OS - Android on PC" },
+
+    { "key": "systemrescue-amd64.iso", "alias": "SystemRescue" },
+    { "key": "memtest86plus-x86_64.iso", "alias": "MemTest86+ Memory Test" },
+    { "key": "gparted-live-amd64.iso", "alias": "GParted Live Partition Editor" },
+
+    { "key": "kali-linux-live-amd64.iso", "alias": "Kali Linux Live  [authorized lab]" },
+    { "key": "blackarch-slim-x86_64.iso", "alias": "BlackArch Slim  [authorized lab]" },
+    { "key": "parrot-security-amd64.iso", "alias": "Parrot Security  [authorized lab]" },
+    { "key": "caine-linux-amd64.iso", "alias": "CAINE Forensics  [authorized lab]" }
+  ],
+
+  "menu_class": [
+    { "dir": "/ISO/General", "class": "folder-general" },
+    { "dir": "/ISO/Security", "class": "folder-security" },
+    { "dir": "/ISO/Lightweight", "class": "folder-lightweight" },
+    { "dir": "/ISO/Recovery", "class": "folder-recovery" },
+    { "dir": "/ISO/Experimental", "class": "folder-experimental" },
+
+    { "key": "ubuntu-desktop-amd64.iso", "class": "ubuntu" },
+    { "key": "fedora-workstation-live-x86_64.iso", "class": "fedora" },
+    { "key": "linuxmint-cinnamon-64bit.iso", "class": "mint" },
+    { "key": "garuda-linux-dr460nized-x86_64.iso", "class": "garuda" },
+    { "key": "nixos-graphical-x86_64-linux.iso", "class": "nixos" },
+    { "key": "mx-linux-xfce-x64.iso", "class": "mx" },
+    { "key": "puppy-linux-x86_64.iso", "class": "puppy" },
+    { "key": "bliss-os-x86_64.iso", "class": "bliss" },
+
+    { "key": "systemrescue-amd64.iso", "class": "systemrescue" },
+    { "key": "memtest86plus-x86_64.iso", "class": "memtest" },
+    { "key": "gparted-live-amd64.iso", "class": "gparted" },
+
+    { "key": "kali-linux-live-amd64.iso", "class": "kali" },
+    { "key": "blackarch-slim-x86_64.iso", "class": "blackarch" },
+    { "key": "parrot-security-amd64.iso", "class": "parrot" },
+    { "key": "caine-linux-amd64.iso", "class": "caine" }
+  ]
+}

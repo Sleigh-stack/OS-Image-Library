@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "libraryName": "Portable Ventoy Multiboot Library",
+  "settings": {
+    "maxConcurrent": 2,
+    "retries": 4,
+    "retryDelaySeconds": 5,
+    "bufferSize": 262144,
+    "userAgent": "VentoyLibrary/1.0 (+local offline library manager)"
+  },
+  "items": [
+    {
+      "id": "ubuntu-desktop",
+      "name": "Ubuntu Desktop LTS",
+      "category": "General",
+      "isoPath": "ISO/General/ubuntu-desktop-amd64.iso",
+      "mode": "managed",
+      "kind": "iso",
+      "persistence": "casper-rw",
+      "notes": "Current LTS desktop image (x86-64 live installer). Point release is resolved from the official SHA256SUMS file.",
+      "resolve": {
+        "type": "sums-index",
+        "indexUrl": "https://releases.ubuntu.com/26.04/SHA256SUMS",
+        "urlBase": "https://releases.ubuntu.com/26.04/",
+        "match": "^ubuntu-[0-9.]*-desktop-amd64\\.iso$",
+        "versionPattern": "([0-9]+\\.[0-9]+(?:\\.[0-9]+)?)-desktop-amd64"
+      }
+    },
+    {
+      "id": "fedora-workstation",
+      "name": "Fedora Workstation",
+      "category": "General",
+      "isoPath": "ISO/General/fedora-workstation-live-x86_64.iso",
+      "mode": "managed",
+      "kind": "iso",
+      "persistence": null,
+      "notes": "Workstation live image. Version and hash come from Fedora's official releases.json index.",
+      "resolve": {
+        "type": "fedora-json",
+        "indexUrl": "https://fedoraproject.org/releases.json",
+        "variant": "Workstation",
+        "subvariant": "Workstation",
+        "arch": "x86_64"
+      }
+    },
+    {
+      "id": "linuxmint-cinnamon",
+      "name": "Linux Mint Cinnamon",
+      "category": "General",
+      "isoPath": "ISO/General/linuxmint-cinnamon-64bit.iso",
+      "mode": "managed",
+      "kind": "iso",
+      "persistence": "casper-rw",
+      "notes": "Cinnamon 64-bit edition. Newest stable release directory is discovered on the official kernel.org mirror.",
+      "resolve": {
+        "type": "listing-sums",
+        "listingUrl": "https://mirrors.kernel.org/linuxmint/stable/",
+        "dirPattern": "href=\"([0-9]+(?:\\.[0-9]+)*)/\"",
+        "sumsFile": "sha256sum.txt",
+        "match": "^linuxmint-[0-9.]+-cinnamon-64bit\\.iso$",
+        "versionPattern": "linuxmint-([0-9.]+)-cinnamon"
+      }
+    },
+    {
+      "id": "garuda-linux",
+      "name": "Garuda Linux KDE Dr460nized",
+      "category": "General",
+      "isoPath": "ISO/General/garuda-linux-dr460nized-x86_64.iso",
+      "mode": "managed",
+      "kind": "iso",
+      "persistence": null,
+      "notes": "Official x86-64 live ISO of the KDE Plasma Dr460nized edition. The newest dated build directory on Garuda's build server is used because the /iso/latest/ links there can lag behind; the .sha256 file beside the ISO supplies the official hash.",
+      "resolve": {
+        "type": "listing-sidecar",
+        "listingUrl": "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/",
+        "dirPattern": "href=\"([0-9]+)/\"",
+        "isoMatch": "^garuda-dr460nized-linux-garuda-[0-9]+\\.iso$",
+        "checksumSuffix": ".sha256"
+      }
+    },
+    {
+      "id": "nixos-graphical",
+      "name": "NixOS Graphical",
+      "category": "General",
+      "isoPath": "ISO/General/nixos-graphical-x86_64-linux.iso",
+      "mode": "managed",
+      "kind": "iso",
+      "persistence": null,
+      "notes": "Graphical ISO from the stable channel. The channel URL always serves the newest build; the .sha256 sidecar supplies the official hash.",
+      "resolve": {
+        "type": "sidecar",
+        "isoUrl": "https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso",
+        "checksumUrl": "https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso.sha256"
+      }
+    },
+    {
+      "id": "mx-linux-xfce",
+      "name": "MX Linux Xfce",
+      "category": "General",
+      "isoPath": "ISO/General/mx-linux-xfce-x64.iso",
+      "mode": "managed",
+      "kind": "iso",
+      "persistence": "MX-Persist",
+      "notes": "64-bit Xfce ISO. Newest file is discovered from the official MX Linux SourceForge release feed.",
+      "resolve": {
+        "type": "sf-rss",
+        "rssUrl": "https://sourceforge.net/projects/mx-linux/rss?path=/Final/Xfce",
+        "isoMatch": "MX-[0-9.]+_Xfce_x64\\.iso/download$",
+        "checksumMode": "sidecar"
+      }
+    },
+    {
+      "id": "puppy-linux",
+      "name": "Puppy Linux (TrixiePup64 Wayland)",
+      "category": "Lightweight",
+      "isoPath": "ISO/Lightweight/puppy-linux-x86_64.iso",
+      "mode": "managed",
+      "kind": "iso",
+      "persistence": null,
+      "notes": "Lightweight 64-bit Woof-CE build. Puppy publishes SHA-512 sums, so this entry is verified with SHA-512.",
+      "resolve": {
+        "type": "sf-rss",
+        "rssUrl": "https://sourceforge.net/projects/pb-gh-releases/rss?path=/TrixiePup64Wayland_release",
+        "isoMatch": "TrixiePup64-Wayland-[^/]+\\.iso/download$",
+        "checksumMode": "list",
+        "checksumUrl": "https://sourceforge.net/projects/pb-gh-releases/files/TrixiePup64Wayland_release/SHA512checksums.txt/download",
+        "hashType": "sha512"
+      }
+    },
+    {
+      "id": "bliss-os",
+      "name": "Bliss OS (Android on PC)",
+      "category": "Experimental",
+      "isoPath": "ISO/Experimental/bliss-os-x86_64.iso",
+      "mode": "unavailable",
+      "kind": "iso",
+      "persistence": null,
+      "unavailableReason": "BlissLabs paused all public Bliss OS images while the next tree is built and publishes no current stable ISO or checksum. Older SourceForge builds are archives only, so no URL is offered rather than a stale one.",
+      "officialPage": "https://blissos.org/download.html"
+    },
+    {
+      "id": "systemrescue",
+      "name": "SystemRescue",
+      "category": "Recovery",
+      "isoPath": "ISO/Recovery/systemrescue-amd64.iso",
+      "mode": "managed",
+      "kind": "iso",
+      "persistence": null,
+      "notes": "Rescue toolkit (amd64). Hash comes from the official .sha256 file next to the image.",
+      "resolve": {
+        "type": "sidecar",
+        "isoUrl": "https://fastly-cdn.system-rescue.org/releases/13.02/systemrescue-13.02-amd64.iso",
+        "checksumUrl": "https://www.system-rescue.org/releases/13.02/systemrescue-13.02-amd64.iso.sha256"
+      }
+    },
+    {
+      "id": "memtest86plus",
+      "name": "MemTest86+",
+      "category": "Recovery",
+      "isoPath": "ISO/Recovery/memtest86plus-x86_64.iso",
+      "mode": "managed",
+      "kind": "zip",
+      "persistence": null,
+      "notes": "MemTest86+ only ships its bootable x86-64 ISO inside a ZIP. The ZIP is verified against the official sha256sum.txt, then the ISO is extracted and the archive removed.",
+      "resolve": {
+        "type": "zip-sums",
+        "indexUrl": "https://www.memtest.org/download/v9.00/sha256sum.txt",
+        "urlBase": "https://www.memtest.org/download/",
+        "match": "mt86plus_[0-9.]+_x86_64\\.iso\\.zip$"
+      }
+    },
+    {
+      "id": "gparted-live",
+      "name": "GParted Live",
+      "category": "Recovery",
+      "isoPath": "ISO/Recovery/gparted-live-amd64.iso",
+      "mode": "managed",
+      "kind": "iso",
+      "persistence": null,
+      "notes": "Partition editor live image. Filename and SHA-256 are read from the official CHECKSUMS.TXT.",
+      "resolve": {
+        "type": "gparted-checksums",
+        "checksumFile": "https://gparted.org/gparted-live/stable/CHECKSUMS.TXT",
+        "urlBase": "https://downloads.sourceforge.net/gparted/",
+        "match": "^gparted-live-[0-9.-]+-amd64\\.iso$"
+      }
+    },
+    {
+      "id": "kali-linux-live",
+      "name": "Kali Linux Live",
+      "category": "Security",
+      "isoPath": "ISO/Security/kali-linux-live-amd64.iso",
+      "mode": "manual",
+      "kind": "iso",
+      "persistence": "persistence",
+      "officialPage": "https://www.kali.org/get-kali/#kali-live",
+      "notes": "Manually supplied lab image. Place the official live amd64 ISO at this path, then run verify.ps1 -Only kali-linux-live -Record once (or drop the official SHA-256 into Checksums\\kali-linux-live.sha256) before trusting it."
+    },
+    {
+      "id": "blackarch-slim",
+      "name": "BlackArch Slim",
+      "category": "Security",
+      "isoPath": "ISO/Security/blackarch-slim-x86_64.iso",
+      "mode": "manual",
+      "kind": "iso",
+      "persistence": "vtoycow",
+      "officialPage": "https://blackarch.org/downloads.html",
+      "notes": "Manually supplied lab image. BlackArch images are x86-64 only; place the ISO here and record its hash with verify.ps1 -Record."
+    },
+    {
+      "id": "parrot-security",
+      "name": "Parrot Security OS",
+      "category": "Security",
+      "isoPath": "ISO/Security/parrot-security-amd64.iso",
+      "mode": "manual",
+      "kind": "iso",
+      "persistence": "persistence",
+      "officialPage": "https://www.parrotsec.org/download/",
+      "notes": "Manually supplied lab image. Place the official Security Edition amd64 ISO here and record its hash with verify.ps1 -Record."
+    },
+    {
+      "id": "caine-linux",
+      "name": "CAINE Linux",
+      "category": "Security",
+      "isoPath": "ISO/Security/caine-linux-amd64.iso",
+      "mode": "manual",
+      "kind": "iso",
+      "persistence": null,
+      "officialPage": "https://www.caine-live.net/",
+      "notes": "Manually supplied forensics lab image. Ventoy has no documented persistence support for CAINE, so it is booted live only."
+    }
+  ]
+}

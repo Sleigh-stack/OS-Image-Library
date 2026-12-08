@@ -1,0 +1,29 @@
+# Downloaded images — never commit ISO payloads
+ISO/**/*.iso
+ISO/**/*.img
+ISO/**/*.zip
+ISO/**/*.part
+
+# Ventoy persistence files and archive extraction workspace
+Persistence/*.dat
+Persistence/extract/
+Persistence/download-state.json
+
+# Runtime logs and progress
+Logs/*
+!Logs/.gitkeep
+!Logs/progress/.gitkeep
+!Logs/tmp/.gitkeep
+Logs/progress/*
+!Logs/progress/.gitkeep
+Logs/tmp/*
+!Logs/tmp/.gitkeep
+
+# Recorded hashes are produced per-drive; commit them only if you intend to pin versions
+# Checksums/*.sha256
+# Checksums/*.sha512
+
+# Windows noise
+Thumbs.db
+desktop.ini
+.DS_Store

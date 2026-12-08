@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="OS Image Library — a portable Ventoy multiboot library">
+  <defs>
+    <linearGradient id="osl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0b"/>
+      <stop offset="0.55" stop-color="#121009"/>
+      <stop offset="1" stop-color="#0b0d0e"/>
+    </linearGradient>
+    <linearGradient id="osl-rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#f97316" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="osl-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f97316" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#osl-bg)"/>
+  <g opacity="0.15" stroke="#3d3325" stroke-width="1">
+    <path d="M0 46h1200M0 92h1200M0 138h1200M0 184h1200M0 230h1200M0 276h1200"/>
+    <path d="M120 0v300M240 0v300M360 0v300M480 0v300M600 0v300M720 0v300M840 0v300M960 0v300M1080 0v300"/>
+  </g>
+
+  <circle cx="962" cy="150" r="180" fill="url(#osl-glow)"/>
+  <g transform="translate(962 150)">
+    <g fill="none" stroke="#f97316" stroke-opacity="0.85">
+      <ellipse cx="0" cy="-46" rx="88" ry="26" stroke-width="2"/>
+      <ellipse cx="0" cy="-14" rx="88" ry="26" stroke-width="1.5" stroke-opacity="0.6"/>
+      <ellipse cx="0" cy="18" rx="88" ry="26" stroke-width="1.5" stroke-opacity="0.4"/>
+      <ellipse cx="0" cy="50" rx="88" ry="26" stroke-width="1.5" stroke-opacity="0.25"/>
+      <path d="M-88 -46v96M88 -46v96" stroke-width="1" stroke-opacity="0.35"/>
+    </g>
+    <circle cx="0" cy="-46" r="4" fill="#fdba74"/>
+  </g>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="84" fill="#f97316" font-size="12" letter-spacing="7" font-weight="600">VENTOY · MULTIBOOT · OFFLINE MANAGER</text>
+    <text x="60" y="160" fill="#f6f1ea" font-size="52" font-weight="600" letter-spacing="-0.5">OS Image Library</text>
+    <text x="66" y="202" fill="#a2988a" font-size="18" font-weight="300">One drive, a dozen systems, verified checksums, and a menu that does not lie.</text>
+    <rect x="64" y="224" width="368" height="2" fill="url(#osl-rule)"/>
+    <text x="64" y="256" fill="#6b6357" font-size="12" letter-spacing="3">POWERSHELL 5.1 · VENTOY 1.1.19 · SHA-256 / SHA-512</text>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+PORTABLE VENTOY MULTIBOOT LIBRARY - QUICK START
+===============================================
+
+WHAT TO COPY
+
+  1. Plug in the Ventoy drive and note its letter (the examples use E:).
+  2. Copy the CONTENTS of this folder to the ROOT of the drive, not the
+     folder itself. When it is done the drive looks like this:
+
+         E:\START.cmd
+         E:\QUICKSTART.txt
+         E:\Scripts\
+         E:\ISO\
+         E:\ventoy\
+         E:\Checksums\
+         E:\Persistence\
+         E:\Logs\
+         E:\Documentation\
+
+  3. The menu, aliases and icons need this version of the Ventoy
+     configuration. If E:\ventoy\ventoy.json or E:\ventoy\theme already
+     exists, copy it somewhere safe first.
+
+  Nothing needs installing, no module is used, and no step needs an
+  administrator prompt. Ventoy itself must already be installed on the drive.
+
+NOT OVERWRITING FILES YOU ALREADY HAVE
+
+  Explorer: merge the folders, and choose Skip for any image you already
+  have. From a prompt, /XO copies only files that are new or newer, so
+  existing images and notes stay untouched:
+
+      robocopy "D:\library" E:\ /E /XO
+
+HOW TO LAUNCH
+
+      E:
+      START.cmd
+
+  or double-click START.cmd in the drive root. START.cmd finds everything
+  relative to itself, so E:, F: or any other letter behaves the same.
+
+  The menu lists every image with its state, the free space and how much
+  partial data is on disk. Numbers select, A/N select all or none, D downloads
+  the selection, R resumes interrupted files, V verifies present images, L
+  shows the download log, Q leaves. Downloads run in the background and
+  resume where they stopped.
+
+CHECKING THE COPY
+
+  START.cmd prints a red LIBRARY CHECK line naming anything missing
+  (manifest, scripts, ventoy.json, theme or icons). No such line means the
+  copy is complete.
+
+  Press V to hash every image that is present. verify.ps1 reports PASS,
+  FAIL (with expected and actual hash), MISSING and NO-REFERENCE per image.
+
+  Run status.ps1 for a plain table of what is present, what is partial and
+  how each download ended.
+
+WHAT THIS SESSION COULD NOT TEST
+
+  - Booting from the finished drive on real hardware.
+  - Writing to the drive itself, and running the menu from an exFAT drive
+    letter other than the one used here (all paths are relative, so they
+    should be unaffected).
+  - Downloading a real image; the download path was resolved and cancelled,
+    and exercised end to end against a small local mock only.

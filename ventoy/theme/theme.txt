@@ -1,0 +1,79 @@
+# GRUB2 theme used by Ventoy for this library.
+# Ventoy reads this file through the "theme" object in /ventoy/ventoy.json.
+# All referenced images live in this same folder.
+
+desktop-image: "background.png"
+desktop-color: "#0b1017"
+title-text: ""
+title-color: "#eaf2ff"
+message-color: "#d5dfec"
+message-bg-color: "#0b1017"
+terminal-box: "terminal_box_*.png"
+
++ boot_menu {
+    left = 8%
+    width = 84%
+    top = 17%
+    height = 66%
+
+    item_color = "#c3d0e0"
+    selected_item_color = "#ffffff"
+
+    item_height = 36
+    item_padding = 5
+    item_spacing = 2
+    icon_width = 26
+    icon_height = 26
+    item_icon_space = 14
+
+    menu_pixmap_style = "menu_*.png"
+    selected_item_pixmap_style = "select_*.png"
+
+    scrollbar = true
+    scrollbar_thumb = "slider_*.png"
+    scrollbar_frame = "scrollbar_*.png"
+}
+
++ progress_bar {
+    id = "__timeout__"
+    text = "@TIMEOUT_NOTIFICATION_SHORT@"
+    text_color = "#8ab4f8"
+
+    left = 8%
+    width = 34%
+    top = 89%
+    height = 22
+
+    bar_style = "progress_bar_*.png"
+    highlight_style = "progress_highlight_*.png"
+}
+
++ label {
+    text = "PORTABLE MULTIBOOT LIBRARY"
+    left = 8%
+    top = 9%
+    width = 60%
+    height = 32
+    color = "#8ab4f8"
+    align = "left"
+}
+
++ label {
+    text = "Select an image with the arrow keys, Enter to boot. Esc returns to the previous menu."
+    left = 8%
+    top = 13%
+    width = 80%
+    height = 24
+    color = "#66788c"
+    align = "left"
+}
+
++ label {
+    text = "@VTOY_HOTKEY_TIP@"
+    left = 8%
+    top = 93%
+    width = 50%
+    height = 24
+    color = "#4d5b6b"
+    align = "left"
+}
